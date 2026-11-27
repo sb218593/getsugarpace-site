@@ -2,25 +2,316 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SugarPace</title>
-  <meta name="description" content="SugarPace helps you cut down on sugary drinks, one tap at a time.">
-  <style>
-    :root { --ink: #1f1d1a; --muted: #6b665e; --bg: #fbf8f3; --accent: #c2562d; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    main { max-width: 640px; margin: 0 auto; padding: 96px 20px; text-align: center; }
-    h1 { font-size: 40px; margin: 0 0 8px; }
-    p { color: var(--muted); }
-    a { color: var(--accent); }
-    footer { margin-top: 48px; font-size: 15px; }
-  </style>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SugarPace · Fewer sugary drinks, at your own pace</title>
+  <meta name="description" content="SugarPace counts your sugary drinks in one tap and builds a plan that lowers your weekly maximum, week by week. No account, no judgment. Coming soon to iPhone.">
+  <meta name="theme-color" content="#fbf4e8">
+  <link rel="canonical" href="https://getsugarpace.com/">
+  <link rel="icon" type="image/png" href="/assets/icon-64.png">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
+  <link rel="preload" href="/fonts/fraunces-soft-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="SugarPace">
+  <meta property="og:title" content="SugarPace · Fewer sugary drinks, at your own pace">
+  <meta property="og:description" content="One tap per drink. A plan that lowers your weekly maximum, week by week. No account, no judgment.">
+  <meta property="og:url" content="https://getsugarpace.com/">
+  <meta property="og:image" content="https://getsugarpace.com/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/site.css?v=20261127a">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SugarPace","operatingSystem":"iOS","applicationCategory":"HealthApplication","inLanguage":"en","description":"Count your sugary drinks in one tap and lower your weekly maximum at your own pace.","url":"https://getsugarpace.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
 </head>
 <body>
-<main>
-  <h1>SugarPace</h1>
-  <p>Cut down on sugary drinks, one tap at a time.</p>
-  <p>Coming soon on the App Store.</p>
-  <footer><a href="/privacy">Privacy Policy</a> · <a href="mailto:support@getsugarpace.com">support@getsugarpace.com</a></footer>
-</main>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="SugarPace, home">
+        <img class="brand-mark" src="/assets/icon-96.png" alt="" width="34" height="34">
+        SugarPace
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="#how">How it works</a>
+        <a class="nav-link" href="#privacy">Privacy</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="pill" href="mailto:support@getsugarpace.com?subject=Tell%20me%20when%20SugarPace%20launches"><span class="dot" aria-hidden="true"></span>Coming soon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow reveal d1">Fewer sugary drinks</span>
+          <h1 class="display reveal d2">Cut back on soda,<br><em>at your own pace.</em></h1>
+          <p class="lede reveal d3">SugarPace counts your sugary drinks in <strong>one tap</strong>. Then it builds a plan that lowers your weekly maximum by one or two drinks at a time. No account, no calorie math, no judgment.</p>
+          <div class="actions reveal d4">
+            <a class="btn btn-store" href="mailto:support@getsugarpace.com?subject=Tell%20me%20when%20SugarPace%20launches" aria-label="Email us to be told when SugarPace launches on the App Store">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.97-1.36 1.95-2.45 1.97-1.07.02-1.41-.64-2.64-.64-1.22 0-1.6.62-2.61.66-1.05.04-1.85-1.05-2.53-2.02-1.38-1.99-2.43-5.62-1.02-8.07.7-1.22 1.95-1.99 3.31-2.01 1.03-.02 2.01.7 2.64.7.63 0 1.81-.86 3.05-.73.52.02 1.98.21 2.92 1.59-.08.05-1.74 1.02-1.71 3.02ZM14.35 4.89c.56-.68.94-1.62.83-2.56-.81.03-1.79.54-2.37 1.21-.52.6-.98 1.56-.86 2.48.9.07 1.83-.46 2.4-1.13Z"/></svg>
+              <span><small>Coming soon on iPhone</small>Tell me at launch</span>
+            </a>
+          </div>
+          <p class="hero-note reveal d5">iPhone · Free to use · No ads · No account</p>
+        </div>
+
+        <div class="hero-visual reveal d3">
+          <div class="phone" aria-hidden="true">
+            <div class="screen" id="screen">
+              <span class="island"></span>
+              <div class="app-date">This week</div>
+              <div class="sp-week">
+                <div class="sp-big"><span class="sp-num" id="spNum">8</span><span class="sp-of">of 14 this week</span></div>
+                <div class="sp-gauge"><span id="spGauge"></span></div>
+                <div class="sp-today" id="spToday">Today: 1 drink</div>
+              </div>
+              <div class="sp-fav-title">My favorites</div>
+              <div class="sp-fav" id="spSoda"><span class="ico">🥤</span><div><b>Soda</b><small>355 ml · 39 g sugar</small></div><span class="plus">+</span></div>
+              <div class="sp-fav"><span class="ico">🍃</span><div><b>Sweetened iced tea</b><small>500 ml</small></div><span class="plus">+</span></div>
+              <div class="sp-fav"><span class="ico">💧</span><div><b>Fruit juice</b><small>250 ml</small></div><span class="plus">+</span></div>
+              <div class="sp-toast" id="spToast"><span>Soda added at 2:41 PM</span><u>Undo</u></div>
+            </div>
+          </div>
+          <div class="sticky-note" aria-hidden="true">“One tap. That's the <b>whole</b> effort.”</div>
+          <button class="replay" type="button" id="replay">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            Watch the tap again
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2 class="h2">Tap. Plan. <em class="nowrap">Drink less.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <div class="step-num">01</div>
+            <h3>Tap when you drink</h3>
+            <p>A soda, an iced tea, a juice: tap it in your favorites and it's logged. Under two seconds, no searching, no scanning.</p>
+          </li>
+          <li class="step">
+            <div class="step-num">02</div>
+            <h3>Pick your pace</h3>
+            <p>Say roughly how many sugary drinks you have per week. SugarPace lowers your weekly maximum by one or two drinks each week, your choice.</p>
+          </li>
+          <li class="step">
+            <div class="step-num">03</div>
+            <h3>See the weeks add up</h3>
+            <p>Your history and a 4-week chart show where you started and how far you've come. Every Monday, a new week begins.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0">
+      <div class="wrap thread">
+        <div>
+          <span class="eyebrow">A plan, not a ban</span>
+          <h2 class="h2">From 18 a week <em>to 10.</em> One step at a time.</h2>
+          <p class="lede" style="margin-top: 22px">Quitting cold turkey rarely lasts. SugarPace sets a weekly maximum you can actually keep, then lowers it a little each week. Go over one week? Nothing resets. The numbers are goals to aim for, not hard limits.</p>
+        </div>
+        <div class="month" id="plan">
+          <div class="month-head">
+            <strong>Your plan</strong>
+            <span>−2 per week</span>
+          </div>
+          <div class="plan-bars" role="img" aria-label="Example plan: a maximum of 18 drinks in week 1, then 16, 14, 12 and 10 in week 5">
+            <div class="plan-bar"><div class="bar" data-v="18" style="--h: 100%"></div><small>Week 1</small></div>
+            <div class="plan-bar"><div class="bar" data-v="16" style="--h: 89%"></div><small>Week 2</small></div>
+            <div class="plan-bar"><div class="bar now" data-v="14" style="--h: 78%"></div><small>Week 3</small></div>
+            <div class="plan-bar"><div class="bar" data-v="12" style="--h: 67%"></div><small>Week 4</small></div>
+            <div class="plan-bar"><div class="bar" data-v="10" style="--h: 56%"></div><small>Week 5</small></div>
+          </div>
+          <div class="month-foot" aria-hidden="true">
+            <span><i style="background: #f2a65a"></i>This week</span>
+            <span><i style="background: var(--accent-wash)"></i>Maximum drinks per week</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap">
+        <svg class="mark" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+          <circle cx="28" cy="28" r="26" stroke="#c86a1c" stroke-opacity=".35" stroke-width="1.5"/>
+          <path d="M17 29.5 24.5 37 40 19" stroke="#c86a1c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <blockquote>You don't need to give up soda. You need <em>one fewer</em> than last week.</blockquote>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Everything you need, nothing more</span>
+          <h2 class="h2">Built for people who <em>hate tracking apps.</em></h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></div>
+            <h3>Favorites, one tap each</h3>
+            <p>Save the drinks you actually have. Adding one is a single tap, with an Undo button if your thumb slips.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+            <h3>A 4-week chart</h3>
+            <p>Each week next to your goal, so you can see the trend at a glance.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12h6"/></svg></div>
+            <h3>No guessing</h3>
+            <p>Sugar grams are optional. If you don't know them, they stay blank. SugarPace never invents a number for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" style="padding-top: 0">
+      <div class="wrap">
+        <div class="vault">
+          <div class="vault-intro">
+            <span class="eyebrow">Your drinks, your phone</span>
+            <h2 class="h2">Who sees <em>what you drink?</em></h2>
+            <p>Nobody but you. SugarPace has no account and no server for your drinks: everything stays on your iPhone.</p>
+            <a class="vault-link" href="/privacy">Read the privacy policy</a>
+          </div>
+          <ul class="vault-list">
+            <li class="yes">
+              <span class="mark" aria-hidden="true"></span>
+              <div>
+                <h3>You</h3>
+                <p>Your drinks, your history, your goal and your plan, stored only on your iPhone.</p>
+              </div>
+            </li>
+            <li>
+              <span class="mark" aria-hidden="true"></span>
+              <div>
+                <h3>Us</h3>
+                <p>Never. Your drinks are never sent to us. There is nothing to sign up for and nothing to log in to.</p>
+              </div>
+            </li>
+            <li>
+              <span class="mark" aria-hidden="true"></span>
+              <div>
+                <h3>Advertisers</h3>
+                <p>None. No ads, no tracking across apps or websites, no selling of your data.</p>
+              </div>
+            </li>
+            <li class="partial">
+              <span class="mark" aria-hidden="true"></span>
+              <div>
+                <h3>Our subscription service</h3>
+                <p>Only if you subscribe to SugarPace Plus: it receives a random anonymous ID and your App Store purchase, to unlock Plus. Never your drinks.</p>
+              </div>
+            </li>
+          </ul>
+          <ul class="vault-facts" aria-label="Protections">
+            <li>No account, no email needed</li>
+            <li>Data stays on your iPhone</li>
+            <li>Payments handled by Apple</li>
+            <li>Delete the app, delete everything</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" style="padding-top: 0">
+      <div class="wrap faq">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="h2">What people <em>ask us.</em></h2>
+          <p class="lede" style="margin-top: 22px">Another question? Email <a href="mailto:support@getsugarpace.com">support@getsugarpace.com</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is SugarPace free?</summary>
+            <p>Yes. The counter, your favorites, your history, the 4-week chart and the reduction plan are free, with no ads. SugarPace Plus is optional: a weekly review that compares your last two full weeks, and plan suggestions based on your results. It costs $29.99 per year with a 3-day free trial, or $6.99 per month. You can cancel anytime in your iPhone settings.</p>
+          </details>
+          <details>
+            <summary>Which drinks count?</summary>
+            <p>The ones you want to cut down: soda, sweetened iced tea, fruit juice, energy drinks, sweet coffee drinks. You decide what goes in your favorites.</p>
+          </details>
+          <details>
+            <summary>What if I go over my maximum?</summary>
+            <p>Nothing resets and nobody scolds you. Your history keeps every week. When a new week starts, you choose: keep the same maximum or go one step lower.</p>
+          </details>
+          <details>
+            <summary>Do I need an account?</summary>
+            <p>No. You open the app and start tapping. There is no sign-up, no email and no password.</p>
+          </details>
+          <details>
+            <summary>Do I have to count sugar grams?</summary>
+            <p>No. SugarPace counts drinks, not grams. You can add the sugar of a drink if you know it, and see a weekly total, but it's optional.</p>
+          </details>
+          <details>
+            <summary>Is this a diet or medical app?</summary>
+            <p>No. SugarPace is a simple habit tool to help you drink fewer sugary drinks. It doesn't give medical advice. If you have a health condition, talk to your doctor.</p>
+          </details>
+          <details>
+            <summary>When can I download it?</summary>
+            <p>SugarPace is coming soon to the App Store for iPhone. <a href="mailto:support@getsugarpace.com?subject=Tell%20me%20when%20SugarPace%20launches">Email us</a> and we'll tell you the day it's out.</p>
+          </details>
+          <details>
+            <summary>Is there an Android version?</summary>
+            <p>Not yet. SugarPace starts on iPhone.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="closing">
+          <div>
+            <h2>One tap per drink.<br><em>That's it.</em></h2>
+            <p>Coming soon to the App Store for iPhone. Email us and we'll tell you the day it's out.</p>
+          </div>
+          <div class="closing-actions">
+            <a class="btn btn-light" href="mailto:support@getsugarpace.com?subject=Tell%20me%20when%20SugarPace%20launches">Tell me at launch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="SugarPace, home">
+            <img class="brand-mark" src="/assets/icon-96.png" alt="" width="34" height="34">
+            SugarPace
+          </a>
+          <p>Fewer sugary drinks, at your own pace.</p>
+        </div>
+        <nav class="footer-links" aria-label="Useful links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a>
+          <a href="mailto:support@getsugarpace.com">support@getsugarpace.com</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© 2026 SugarPace</span>
+        <span>Made by an independent developer.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/home.js" defer></script>
 </body>
 </html>
